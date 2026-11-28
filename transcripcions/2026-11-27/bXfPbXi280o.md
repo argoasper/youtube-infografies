@@ -9,7 +9,7 @@ te_transcripcio: False
 
 ## Descripció
 
-🎁 Mentoría gratis cada domingo: vemos cosas como estas con mucho más detalle. Entra desde el grupo de WhatsApp: https://tuequipoia.academy/yt/103-noticias-character-ai-subasta
+🎁 Mentoría gratis cada domingo:  https://tuequipoia.academy/yt/103-noticias-character-ai-subasta
 
 Las 6 noticias de inteligencia artificial de la semana. Una empresa de chatbots en quiebra quiere subastar los chats privados de más de 21 millones de cuentas y 42 fiscales de Estados Unidos intentan frenarlo: te cuento qué se subasta, qué dicen los fiscales y qué puedes hacer tú. Además, el cupo de uso de ChatGPT cambia en diciembre; Walmart deja que la IA de Meta haga tus compras del Black Friday; Google quiere que su buscador con IA lea tus gastos y tus documentos; Nueva York prohíbe los juguetes con chatbot; y la versión nueva de ChatGPT para el chat.
 
