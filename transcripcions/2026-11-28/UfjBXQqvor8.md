@@ -11,6 +11,7 @@ te_transcripcio: False
 
 Si usáis ChatGPT, desde diciembre os cambian las reglas: un solo cupo para el chat y Codex, y el modo rápido deja de gastar. Además, todas las noticias de IA de la semana: Gemini Notebook, Gemini 4 Neon, Claude, la prueba de Riemann hecha con Claude (lo comprobado y lo que falta), WhatsApp, Grok, Qwen y lo que viene.
 📬 Lo que pruebo cada semana, en la newsletter: https://diariovida.com/suscribete/?utm_source=youtube&utm_medium=video&utm_campaign=chatgpt-cambia-las-reglas-claude-y-riema
+📋 Todas las noticias, con su enlace y si funcionan ya en España: https://diariovida.com/noticias-ia-semana-22-28-noviembre-2026/?utm_source=youtube&utm_medium=video&utm_campaign=noticiero2-articulo
 
 29 noticias en 6 bloques: Google, ChatGPT, Claude, el cotilleo de Riemann, el resto y lo que viene. Lo que está en pruebas va marcado como «en pruebas»: nadie lo tiene todavía.
 
