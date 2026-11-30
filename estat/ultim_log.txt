@@ -1,24 +1,22 @@
 Canal: @PauBerenguerAI
-  + 🧭 Las 6 ETAPAS de Agent Skills para Programar con Claude Code #claudecode #ia (2026-11-28) transcripció: no — IpBlocked: 
-  + Agent Skills: El Sistema de un Ingeniero de ANTHROPIC para tu Claude Code (2026-11-28) transcripció: no — IpBlocked: 
+  + 🧰 3 Packs de Skills para Claude Code y CUÁNDO Usar Cada Uno #claudecode #ia (2026-11-29) transcripció: no — RequestBlocked: 
 Canal: @SaulDiaz_CEO_SyntesIALabs
 Canal: @sharbelxyz
-  + 7 NEW Hermes Agent Upgrades You NEED To Implement Today (2026-11-29) transcripció: no — IpBlocked: 
+  + 7 NEW Hermes Agent Upgrades You NEED To Implement Today (2026-11-29) transcripció: no — RequestBlocked: 
 Canal: @Paco_Vida
-  + Lo que creas en Claude, ya como app en Windows y Mac (2026-11-29) transcripció: no — IpBlocked: 
-  + WhatsApp ya programa mensajes (así se hace) (2026-11-29) transcripció: no — IpBlocked: 
-  + El curso de IA obligatorio en esta empresa (y es gratis) (2026-11-28) transcripció: no — IpBlocked: 
-  + ChatGPT cambia las reglas, Gemini y Claude: noticias IA de la semana (2026-11-28) transcripció: no — IpBlocked: 
+  + Cómo conectar Claude Code con Gemini Notebook (gratis) (2026-11-30) transcripció: no — RequestBlocked: 
+  + Gemini Notebook te entrena para el examen tipo test (2026-11-30) transcripció: no — RequestBlocked: 
+  + Gemini Notebook te hace un videojuego con tu temario (sin botón) (2026-11-29) transcripció: no — RequestBlocked: 
+  + Lo que creas en Claude, ya como app en Windows y Mac (2026-11-29) transcripció: no — RequestBlocked: 
+  + WhatsApp ya programa mensajes (así se hace) (2026-11-29) transcripció: no — RequestBlocked: 
 Canal: @EDteam
+  + Los cuatro niveles de agentes de IA (2026-11-30) transcripció: no — RequestBlocked: 
 Canal: @SoyMartinToledo
-  + Claude Code gasta 97.000 tokens antes de que escribas #shorts (2026-11-28) transcripció: no — IpBlocked: 
-  + Claude + Meta MCP : Crea una Fábrica de ADS con IA (2026-11-28) transcripció: no — IpBlocked: 
+  + Aprende el 95% de Claude Code en 24 minutos (2026-11-29) transcripció: no — RequestBlocked: 
 Canal: @Rodolf_Carrasco
-  + NUEVO MAGI-2 + Claude es una LOCURA...y Casi No Cuesta NADA (2026-11-28) transcripció: no — IpBlocked: 
 Canal: @Tomas.Montiel
-  + NUEVO OpenCode 2.4: tu EQUIPO de agentes IA GRATIS y en local (2026-11-28) transcripció: no — IpBlocked: 
+  + NUEVA actualización de NotebookLM: crea WEBS interactivas GRATIS (Gemini Notebook) (2026-11-30) transcripció: no — RequestBlocked: 
 Canal: @Verabadias
-  + China LIBERÓ MAGI-2 🤯 Claude ya hace VIDEOS con SONIDO por casi nada (2026-11-28) transcripció: no — IpBlocked: 
 Canal: @pablotapias
-  + n8n Nod: el agente GRATIS que trabaja por ti (2026-11-28) transcripció: no — IpBlocked: 
-Vídeos nous: 13 · amb transcripció: 0
+  + Este vídeo se BORRA en 24 horas (2026-11-30) transcripció: no — RequestBlocked: 
+Vídeos nous: 11 · amb transcripció: 0
