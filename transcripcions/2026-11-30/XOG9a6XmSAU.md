@@ -11,7 +11,7 @@ te_transcripcio: False
 
 NotebookLM GRATIS ahora crea WEBS interactivas con tus documentos: tutorial en español de la nueva actualización (NotebookLM ahora se llama Gemini Notebook). Te enseño en 5 niveles a convertir un PDF en una web para estudiar con línea de tiempo y examen, un Excel en un panel con gráficas y filtros, y unas notas desordenadas en un organizador con cuenta atrás y calculadora. Sin programar, sin tarjeta y con los límites reales del plan gratis.
 
-🎁 GRATIS: «Kit Webs NotebookLM» =
+🎁 GRATIS: «Kit Webs NotebookLM» =https://desarrollosconia.com/mentorias-domingos/?utm_source=youtube&utm_content=XOG9a6XmSAU
 
 
 🚨 Sígueme en Instagram: https://www.instagram.com/tomas.montiel_
