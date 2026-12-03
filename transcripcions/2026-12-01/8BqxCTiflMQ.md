@@ -1,7 +1,7 @@
 ---
 id: 8BqxCTiflMQ
 url: https://www.youtube.com/watch?v=8BqxCTiflMQ
-titol: "Gemini 4 es increíble, pero ¿puede costarte tu cuenta de Google?"
+titol: "Gemini 4 Neon es increíble, PERO…"
 canal: "EDteam"
 publicat: 2026-12-01T22:51:26+00:00
 te_transcripcio: False
