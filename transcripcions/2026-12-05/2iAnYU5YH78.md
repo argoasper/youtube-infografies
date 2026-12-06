@@ -1,7 +1,7 @@
 ---
 id: 2iAnYU5YH78
 url: https://www.youtube.com/watch?v=2iAnYU5YH78
-titol: "OpenAI se tambalea: noticias IA de la semana"
+titol: "Google ya traduce en directo (y ChatGPT cambia): noticias IA de la semana"
 canal: "Paco Vida"
 publicat: 2026-12-05T11:37:37+00:00
 te_transcripcio: False
@@ -9,7 +9,7 @@ te_transcripcio: False
 
 ## Descripció
 
-OpenAI se tambalea: ingresa un 20 % menos de lo que se había marcado, en parte por su último modelo, según The Wall Street Journal; OpenAI no da cifras. Mi opinión, y es solo eso, una opinión: en uno o dos años OpenAI acabará absorbida por otra grande.
+Google ya traduce en directo y ChatGPT cambia. Y OpenAI se tambalea: ingresa un 20 % menos de lo que se había marcado, en parte por su último modelo, según The Wall Street Journal; OpenAI no da cifras. Mi opinión, y es solo eso, una opinión: en uno o dos años OpenAI acabará absorbida por otra grande.
 📬 Newsletter gratis, una herramienta útil cada semana: https://diariovida.com/suscribete/?utm_source=youtube&utm_medium=video&utm_campaign=openai-se-tambalea-noticias-ia-de-la-sem
 🎁 Regalo: «Animaciones para el trabajo con Gemini, Claude y ChatGPT»: https://diariovida.com/animaciones-trabajo-gemini/?utm_source=youtube&utm_medium=video&utm_campaign=openai-se-tambalea-noticias-ia-de-la-sem
 📰 Cada noticia con su enlace y si la podéis usar ya: https://diariovida.com/noticias-ia-semana-28-noviembre-4-diciembre-2026/?utm_source=youtube&utm_medium=video&utm_campaign=noticiero3-articulo
