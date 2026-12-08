@@ -11,7 +11,7 @@ te_transcripcio: False
 
 OBTÉN TODOS mis AGENTES con 99% de DESCUENTO: https://verabadias.gumroad.com/
 
-🛠️ Las herramientas son gratis. Lo difícil es que funcionen en TU proyecto: lo armamos juntos en vivo cada sábado. por lo que cuesta un café 👉 https://www.skool.com/cofradia
+🛠️ Las herramientas son gratis. Lo difícil es que funcionen en TU proyecto: lo armamos juntos en vivo cada sábado. por lo que cuesta un café 👉 https://appsclavitud.com/go/VboUEy3L2d0
 
 Otras Guías IA Gratis en mi TELEGRAM 🚹➡️ https://t.me/VeraBadias
 ¿Quieres un PLAN que FUNCIONE? yo te lo diseño➡️ https://cal.com/verabadias/30min

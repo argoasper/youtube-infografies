@@ -11,7 +11,7 @@ te_transcripcio: False
 
 🔐 Kit gratis para revisar tus servidores: https://appsclavitud.com/cuantico
 
-🛠️ Las herramientas son gratis. Lo difícil es que funcionen en TU proyecto: lo armamos juntos en vivo cada sábado. por lo que cuesta un café 👉 https://www.skool.com/cofradia
+🛠️ Las herramientas son gratis. Lo difícil es que funcionen en TU proyecto: lo armamos juntos en vivo cada sábado. por lo que cuesta un café 👉 https://appsclavitud.com/go/t49VEiNWwR8
 
 Guías IA gratis en mi Telegram: https://t.me/VeraBadias
 
